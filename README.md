@@ -15,8 +15,8 @@ https://t.me/toneachat
 课件地址：https://ton-org.notion.site/TON-NFT-2-0-2655274bd2cf807291edda0280c42e59
 
 领奖信息收集：
-1. 你的 Telegram 用户名 = ？
-2. 你的主网 TON 钱包地址 = ？
+1. 你的 Telegram 用户名 = @big_big_fish1011
+2. 你的主网 TON 钱包地址 = UQAq_FBCWCGufLvxQY_ivhogT8TeC16VwYQtPHXlUK80vjSv
 
 
 ## 任务：构思 NFT 版权方案
@@ -31,5 +31,7 @@ https://t.me/toneachat
 2. 你的方案有什么优势？
 3. 你的方案有什么取舍和不足？
 
-
+方案: 将NFT链接到动态链上版权注册表，实时更新权益。
+优势: 权益信息始终最新；易于在市场整合。
+权衡点: 依赖注册表稳定性；增加系统复杂性。
 
